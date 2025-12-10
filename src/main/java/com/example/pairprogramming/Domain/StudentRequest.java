@@ -1,10 +1,13 @@
-package com.example.pairprogramming.domain;
+package com.example.pairprogramming.Domain;
+
+import java.time.LocalDate;
 
 import lombok.Data;
 
 @Data
 public class StudentRequest {
-    private String name;
+    private String fullname;
     private String nim;
     private String address;
+    private LocalDate dob;
 }

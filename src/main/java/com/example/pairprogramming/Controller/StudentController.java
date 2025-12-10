@@ -1,8 +1,8 @@
-package com.example.pairprogramming.controller;
+package com.example.pairprogramming.Controller;
 
-import com.example.pairprogramming.domain.Student;
-import com.example.pairprogramming.domain.StudentRequest;
-import com.example.pairprogramming.service.StudentService;
+import com.example.pairprogramming.Domain.Student;
+import com.example.pairprogramming.Domain.StudentRequest;
+import com.example.pairprogramming.Service.StudentService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 
